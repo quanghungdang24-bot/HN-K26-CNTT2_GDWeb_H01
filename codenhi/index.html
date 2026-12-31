@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeNhí - Lập trình cho trẻ 7-14 tuổi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">CodeNhí</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#khoa-hoc">Khóa học</a></li>
+          <li><a href="index.html#hoc-phi">Học phí</a></li>
+          <li><a href="dang-ky.html">Đăng ký</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-cta" href="dang-ky.html">Học thử miễn phí</a>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <h1>Bé học lập trình mà chơi</h1>
+
+    <div class="layout">
+      <div class="content">
+        <section id="khoa-hoc">
+          <h2 class="section-title">Khóa học</h2>
+          <div class="card-list">
+            <article class="card">
+              <span class="badge">Hot</span>
+              <img src="images/khoa-hoc-1.jpg" alt="Scratch cơ bản" width="600" height="400">
+              <h3>Scratch cơ bản</h3>
+              <p>Kéo thả khối lệnh, làm game nhỏ.</p>
+              <div class="card-footer">
+                <span class="price">2.400.000đ</span>
+                <a class="btn" href="dang-ky.html">Đặt ngay</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/khoa-hoc-2.jpg" alt="Nhân vật màn chơi" width="600" height="400">
+              <h3>Game với Scratch</h3>
+              <p>Thiết kế nhân vật, màn chơi.</p>
+              <div class="card-footer">
+                <span class="price">3.200.000đ</span>
+                <a class="btn" href="dang-ky.html">Đặt ngay</a>
+              </div>
+            </article>
+            <article class="card">
+              <span class="badge">Hot</span>
+              <img src="images/khoa-hoc-3.jpg" alt="Biến, vòng lặp" width="600" height="400">
+              <h3>Python cho trẻ</h3>
+              <p>Biến, vòng lặp qua bài toán vui.</p>
+              <div class="card-footer">
+                <span class="price">4.500.000đ</span>
+                <a class="btn" href="dang-ky.html">Đặt ngay</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/khoa-hoc-4.jpg" alt="Robot" width="600" height="400">
+              <h3>Robotics</h3>
+              <p>Lắp ráp và lập trình robot.</p>
+              <div class="card-footer">
+                <span class="price">5.200.000đ</span>
+                <a class="btn" href="dang-ky.html">Đặt ngay</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="hoc-phi">
+          <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Học phí" và bảng -->
+           <h2 class="section-title">Học phí</h2>
+           <table>
+            <caption>Học phí các khoá học</caption>
+              <thead>
+                <tr>
+                  <th rowspan="2" scope="col">Khoá học</th>
+                  <th rowspan="2" scope="col">Thời lượng</th>
+                  <th colspan="2" scope="col">Học phí (đồng)</th>
+                </tr>
+
+                <tr>
+                  <th scope="col">Trực tiếp</th>
+                  <th scope="col">Online</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <th scope="row">Scratch cơ bản</th>
+                  <td scope="row">12 buổi</td>
+                  <td scope="row">2.400.000</td>
+                  <td scope="row">1.800.000</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">Game với Scratch</th>
+                  <td scope="row">16 buổi</td>
+                  <td scope="row">3.200.000</td>
+                  <td scope="row">2.400.000</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">Python cho trẻ</th>
+                  <td scope="row">20 buổi</td>
+                  <td scope="row">4.500.000</td>
+                  <td scope="row">3.500.000</td>
+                </tr>
+              </tbody>
+
+              <tfoot>
+                <tr>
+                  <td colspan="4">Giảm 10% khi đăng kí từ 2 khoá trở lên</td>
+                </tr>
+              </tfoot>
+           </table>
+        </section>
+      </div>
+      <aside class="sidebar"> <!-- doi thanh aside -->
+        <h2>Lịch khai giảng</h2>
+        <ul>
+          <li>Scratch: 05/01/2027</li>
+          <li>Python: 12/01/2027</li>
+          <li>Robotics: 19/01/2027</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container">
+      <p>CodeNhí – 9 Duy Tân, Hà Nội</p>
+      <p><a href="https://www.facebook.com/codenhi.demo">Facebook CodeNhí</a></p>
+      <form class="newsletter" method="post" action="dang-ky-tin.html">
+        <label for="email-tin">Nhận ưu đãi qua email</label>
+        <input type="email" id="email-tin" name="" placeholder="email@vidu.com">
+        <button type="submit">Đăng ký</button>
+      </form>
+    </div>
+  </footer>
+</body>
+</html>
